@@ -9,3 +9,5 @@ Préparé le 2026-12-29. Modèle : https://kolysee.kolysee.workers.dev/ (site d'
 - À l'ouverture officielle : retirer ce bloc à la fin du script de `index.html` et mettre à jour le bandeau et l'aide « payant ».
 - `confidentialite.html` reprend le texte de la page de l'appli : modifier les deux ensemble.
 - Captures faites avec un compte de démonstration fictif (« Awa »).
+- Refonte du 2026-12-29 (soir), à sa demande : esprit du site de téléchargement de Claude, avec du mouvement. Sections : titre « Révise ton D.E même dans le gbaka » et gbaka animé, téléphone où l'on navigue (5 questions, fiche, sujets, progrès), une journée de 6 h 30 à 21 h 30, contenu par niveau L1/L2/L3, installation, aide.
+- Aperçu privé : https://claude.ai/artifact/11dT6PPqECS7PtMmDiPUNQ
